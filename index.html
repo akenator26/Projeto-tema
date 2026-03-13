@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Memorias Terceirão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER MODERNO -->
+    <header class="header">
+        <div class="logo" src="Logo.png">Gladiadores</div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Terceirão 2026</h1>
+            <p>Site desenvolvido para guardar memorias</p>
+            <button onclick="mostrarMensagem()">Saiba Mais</button>
+        </div>
+    </section>
+    
+<!-- SEÇÃO DE DESTAQUES -->
+<section class="destaques">
+    <h2>Nossos Destaques</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="img/SaveClip.App_627670310_17851411917671243_2242918639415294365_n.jpg" alt="Trote Carnaval">
+            <h3>Trotes</h3>
+            <p>1° Trote: Carnaval</p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/melhores-dias.jpg" alt="Melhores dias da turma">
+            <h3>Melhores dias</h3>
+            <p>Todos</p>
+        </div>
+
+        <div class="card">
+            <img src="imagens/formatura.jpg" alt="Formatura">
+            <h3>Formatura</h3>
+            <p>Estamos planejando... aguarde até Dezembro.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+.destaques {
+    padding: 50px 20px;
+    text-align: center;
+    background: #fbfbfb;
+}
+
+.destaques h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    background: #5880dc;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgb(226, 226, 232);
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+</style>
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 - Memorias Terceeirão</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
